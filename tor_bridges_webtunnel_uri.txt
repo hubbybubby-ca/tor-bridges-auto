@@ -1,13 +1,12 @@
 # profile-title: 🧅 TOR_BRIDGES_WEBTUNNEL.txt → tor:// 🧅
 # profile-update-interval: 6
-# Date/Time: 2026-12-26 / 15:17 (UTC)
-# Количество: 7
+# Date/Time: 2026-12-26 / 21:34 (UTC)
+# Количество: 6
 #
 
 tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC93D1292BBC41735867CF8?url=https%3A%2F%2Fx7t2qctb.xoomlia.com%2Fqzxrtfmu%2F&ver=0.0.1
 tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC93D1292BBC41735867CF8?url=https%3A%2F%2Fx7t2qctb.xoomlia.com%2Fqzxrtfmu%2F&ver=0.0.3
 tor://webtunnel@[2001:db8:35c8:629c:c5f9:9167:6272:2e92]:443/9D542D1BCF5994FF21ED379AA68DD691F305E03C?url=https%3A%2F%2Fwebtunnel.offblast.org%2FoaxifL26HqflyooEBmgvNgmt&ver=0.0.3
 tor://webtunnel@[2001:db8:35c8:629c:c5f9:9167:6272:2e92]:443/9D542D1BCF5994FF21ED379AA68DD691F305E03C?url=https%3A%2F%2Fwebtunnel.offblast.org%2FoaxifL26HqflyooEBmgvNgmt&ver=0.0.4
+tor://webtunnel@[2001:db8:628e:4cc:75b8:a286:fd79:4e82]:443/4723A337C3F108B96EF7429EC3DD96F3222B589D?url=https%3A%2F%2Fapi.mittarovo.cz%2F5E8310CF0A&ver=0.0.4
 tor://webtunnel@[2001:db8:880a:108b:916e:70d9:1f77:d755]:443/933C998EC827D1C17CC93D1292BBC41735867CF8?url=https%3A%2F%2Fwt.xoomlia.com%2FLsd6ebydoA5t5JdXGLq71O2I&ver=0.0.1
-tor://webtunnel@[2001:db8:e40f:2e7c:eaa0:a693:c904:6780]:443/63BC6E53914453BF8C4355082EC907E72E68B7C4?url=https%3A%2F%2Fanoni.net%2Fsgs%2Flol&ver=0.0.3
-tor://webtunnel@[2001:db8:e40f:2e7c:eaa0:a693:c904:6780]:443/63BC6E53914453BF8C4355082EC907E72E68B7C4?url=https%3A%2F%2Fanoni.net%2Fsgs%2Flol&ver=0.0.4
