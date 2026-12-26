@@ -17,7 +17,7 @@
 
 ### Откуда берутся мосты
 
-Исходные файлы находятся в разделе **[TOR-BRIDGES](https://github.com/igareck/vpn-configs-for-russia/tree/main/TOR-BRIDGES)** репозитория `igareck/vpn-configs-for-russia`:
+Исходные файлы находятся в разделе **[TOR-BRIDGES](https://github.com/igareck/vpn-configs-for-russia/tree/main/TOR-BRIDGES)** репозитория `**[igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia)**`:
 
 | Исходный файл | Что содержит |
 |---|---|
@@ -186,7 +186,7 @@ The script fetches the files through the raw.githack.com proxy:
 https://raw.githack.com/igareck/vpn-configs-for-russia/main/TOR-BRIDGES/
 ```
 
-💡 The upstream repository re-tests bridges every 4 hours (latency, speed, reachability). Always use fresh data.
+💡 The upstream repository re-tests bridges every 6 hours (latency, speed, reachability). Always use fresh data.
 
 ---
 
