@@ -145,7 +145,7 @@ tor_bridges_webtunnel_uri.txt Только webtunnel https://raw.githubuserconte
 
 Благодарности
 
-· igareck — за сбор, проверку и публикацию мостов Tor, работающих в РФ.
+· - **[igareck](https://github.com/igareck)** — за сбор, проверку и публикацию мостов Tor, работающих в РФ. — за сбор, проверку и публикацию мостов Tor, работающих в РФ.
 · Сообществу Tor Project — за сами мосты и протокол.
 · Всем, кто тестирует и сообщает о проблемах.
 
@@ -154,7 +154,7 @@ tor_bridges_webtunnel_uri.txt Только webtunnel https://raw.githubuserconte
 Отказ от ответственности
 
 Этот репозиторий предоставляется «как есть», без каких-либо гарантий.
-Исходные данные принадлежат их автору (igareck).
+Исходные данные принадлежат их автору (**[igareck](https://github.com/igareck)**).
 Используйте на свой страх и риск и соблюдайте законодательство вашей страны.
 
 ---
@@ -172,7 +172,7 @@ All credit for collecting, testing, and maintaining the original bridge lists be
 
 Source of the bridges
 
-The source files live in the TOR-BRIDGES directory of igareck/vpn-configs-for-russia:
+The source files live in the **[TOR-BRIDGES](https://github.com/igareck/vpn-configs-for-russia/tree/main/TOR-BRIDGES)** directory of **[igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia)**:
 
 Source file Contents
 TOR_BRIDGES_TOP100.txt Top 100 bridges (mixed types)
@@ -299,7 +299,7 @@ Limitations & notes
 
 Credits
 
-· igareck — for collecting, testing, and publishing Tor bridges that work in Russia.
+· - **[igareck](https://github.com/igareck)** — за сбор, проверку и публикацию мостов Tor, работающих в РФ. — for collecting, testing, and publishing Tor bridges that work in Russia.
 · The Tor Project community — for the bridges and the protocol.
 · Everyone who tests and reports issues.
 
@@ -308,5 +308,5 @@ Credits
 Disclaimer
 
 This repository is provided “as is”, without any warranties.
-The source data belongs to its author (igareck).
+The source data belongs to its author - (**[igareck](https://github.com/igareck)**).
 Use at your own risk and comply with the laws of your country.
