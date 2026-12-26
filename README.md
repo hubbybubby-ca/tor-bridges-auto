@@ -19,7 +19,7 @@
 
 ### Откуда берутся мосты
 
-Исходные файлы находятся в разделе **[TOR-BRIDGES](https://github.com/igareck/vpn-configs-for-russia/tree/main/TOR-BRIDGES)** репозитория `**[igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia)**`:
+Исходные файлы находятся в разделе **[TOR-BRIDGES](https://github.com/igareck/vpn-configs-for-russia/tree/main/TOR-BRIDGES)** репозитория **[igareck/vpn-configs-for-russia](https://github.com/igareck/vpn-configs-for-russia)**:
 
 | Исходный файл | Что содержит |
 |---|---|
