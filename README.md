@@ -1,8 +1,10 @@
 # 🧅 Tor Bridges Auto (tor:// URI)
 
-[🇷🇺 Русский](#-русский) | [🇬🇧 English](#-english)
+[🇷🇺 Русский](#rus) | [🇬🇧 English](#eng)
 
 ---
+
+<a id="rus"></a>
 
 ## 🇷🇺 Русский
 
@@ -159,7 +161,9 @@ tor_bridges_webtunnel_uri.txt Только webtunnel https://raw.githubuserconte
 
 ---
 
-🇬🇧 English
+<a id="eng"></a>
+
+## 🇬🇧 English
 
 About
 
