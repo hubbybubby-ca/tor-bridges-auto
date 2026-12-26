@@ -107,8 +107,6 @@ tor_bridges_obfs4_uri.txt Только obfs4 https://raw.githubusercontent.com/h
 tor_bridges_vanilla_uri.txt Только vanilla https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt
 tor_bridges_webtunnel_uri.txt Только webtunnel https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt
 
-⚠️ Замените hubbybubby-ca на свой ник, если репозиторий переименован или скопирован.
-
 ---
 
 Как пользоваться
@@ -262,8 +260,6 @@ tor_bridges_top100_uri.txt Top 100 bridges as tor:// https://raw.githubuserconte
 tor_bridges_obfs4_uri.txt obfs4 only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_obfs4_uri.txt
 tor_bridges_vanilla_uri.txt vanilla only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt
 tor_bridges_webtunnel_uri.txt webtunnel only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt
-
-⚠️ Replace hubbybubby-ca with your own username if the repository was renamed or forked.
 
 ---
 
