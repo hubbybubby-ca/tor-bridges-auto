@@ -99,15 +99,16 @@ tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC
 
 ---
 
-Готовые файлы (ссылки для подписок)
+### Готовые файлы (ссылки для подписок)
 
 После успешного запуска в корне репозитория появляются файлы:
 
-Файл Описание Raw-ссылка
-tor_bridges_top100_uri.txt ТОП-100 мостов в tor:// https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_top100_uri.txt
-tor_bridges_obfs4_uri.txt Только obfs4 https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_obfs4_uri.txt
-tor_bridges_vanilla_uri.txt Только vanilla https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt
-tor_bridges_webtunnel_uri.txt Только webtunnel https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt
+| Файл | Описание | Raw-ссылка |
+|---|---|---|
+| `tor_bridges_top100_uri.txt` | ТОП-100 мостов в `tor://` | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_top100_uri.txt) |
+| `tor_bridges_obfs4_uri.txt` | Только obfs4 | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_obfs4_uri.txt) |
+| `tor_bridges_vanilla_uri.txt` | Только vanilla | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt) |
+| `tor_bridges_webtunnel_uri.txt` | Только webtunnel | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt) |
 
 ---
 
@@ -255,15 +256,16 @@ tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC
 
 ---
 
-Generated files (subscription links)
+### Generated files (subscription links)
 
 After a successful run, the following files appear in the repository root:
 
-File Description Raw link
-tor_bridges_top100_uri.txt Top 100 bridges as tor:// https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_top100_uri.txt
-tor_bridges_obfs4_uri.txt obfs4 only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_obfs4_uri.txt
-tor_bridges_vanilla_uri.txt vanilla only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt
-tor_bridges_webtunnel_uri.txt webtunnel only https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt
+| File | Description | Raw link |
+|---|---|---|
+| `tor_bridges_top100_uri.txt` | Top 100 bridges as `tor://` | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_top100_uri.txt) |
+| `tor_bridges_obfs4_uri.txt` | obfs4 only | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_obfs4_uri.txt) |
+| `tor_bridges_vanilla_uri.txt` | vanilla only | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_vanilla_uri.txt) |
+| `tor_bridges_webtunnel_uri.txt` | webtunnel only | [raw](https://raw.githubusercontent.com/hubbybubby-ca/tor-bridges-auto/main/tor_bridges_webtunnel_uri.txt) |
 
 ---
 
