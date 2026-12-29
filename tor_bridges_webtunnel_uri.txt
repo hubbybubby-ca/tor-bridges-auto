@@ -1,13 +1,13 @@
 # profile-title: 🧅 TOR_BRIDGES_WEBTUNNEL.txt → tor:// 🧅
 # profile-update-interval: 6
-# Date/Time: 2026-12-29 / 01:38 (UTC)
+# Date/Time: 2026-12-29 / 14:46 (UTC)
 # Количество: 25
 #
 
-tor://webtunnel@[2001:db8:309:cdb:16f0:62c:28e1:9524]:443/C038344E981F9BA209E420EAC4ECE1D4193BB355?url=https%3A%2F%2Fshoes.tworiverssoftware.com%2F2GDD1PZDcm4UPkPEfYulA6nZ&ver=0.0.6
 tor://webtunnel@[2001:db8:4a7:f9d5:dd5:a50d:e609:b356]:443/0FF5783D11A1B411A5815CE0C6C25AD584D281FE?url=https%3A%2F%2Fcdn.xoomlia.com%2Fdzq3%2F&ver=0.0.3
 tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC93D1292BBC41735867CF8?url=https%3A%2F%2Fx7t2qctb.xoomlia.com%2Fqzxrtfmu%2F&ver=0.0.1
 tor://webtunnel@[2001:db8:12ff:2d55:9130:36a7:c49b:d1f4]:443/933C998EC827D1C17CC93D1292BBC41735867CF8?url=https%3A%2F%2Fx7t2qctb.xoomlia.com%2Fqzxrtfmu%2F&ver=0.0.3
+tor://webtunnel@[2001:db8:1481:590d:e9ab:55b:3a06:df55]:443/1E9F2890F94050820C95062273D6F1F547FD7EA4?url=https%3A%2F%2Ftest.jigolojohn.com%2FEpTdtesD5IbUn2pytNRlMJV0&ver=0.0.7
 tor://webtunnel@[2001:db8:16dd:e87a:be69:57a6:40b3:21da]:443/6D1E413706CFB579D293C2539901D03F31C1DE6C?url=https%3A%2F%2Fcyberspace.rest%2Fr5DN8hUb7tq1gPuoLtxDdrBk&ver=0.0.7
 tor://webtunnel@[2001:db8:1783:70fb:3cd:7b40:f341:b9b0]:443/44E2B4E15FC4B201B4B68911FF5B3284899AB98C?url=https%3A%2F%2Fstatic.tschan.ch%2F532dc73de0d3cf339748a0d0625f6d8e&ver=0.0.5
 tor://webtunnel@[2001:db8:1da7:e44a:892b:6ada:b3e2:4160]:443/ACBB486B9D60979A05E623D11CC8181A16A81E51?url=https%3A%2F%2Fusa.bulger.au%2F7gBqm1jbTOpU0jLV91IZHN0f&ver=0.0.1
