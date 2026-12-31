@@ -1,7 +1,7 @@
 # profile-title: 🧅 TOR_BRIDGES_WEBTUNNEL.txt → tor:// 🧅
 # profile-update-interval: 6
-# Date/Time: 2026-12-30 / 23:26 (UTC)
-# Количество: 23
+# Date/Time: 2026-12-31 / 05:43 (UTC)
+# Количество: 24
 #
 
 tor://webtunnel@[2001:db8:309:cdb:16f0:62c:28e1:9524]:443/C038344E981F9BA209E420EAC4ECE1D4193BB355?url=https%3A%2F%2Fshoes.tworiverssoftware.com%2F2GDD1PZDcm4UPkPEfYulA6nZ&ver=0.0.6
@@ -26,4 +26,5 @@ tor://webtunnel@[2001:db8:8f9d:7cf3:4369:a1d5:4b74:3d25]:443/1F4BB0339C869983899
 tor://webtunnel@[2001:db8:945c:e0b9:7e4c:c974:ff00:d4c5]:443/91937F3EFB3BE5169788AC7C8BF07460B7E306DB?url=https%3A%2F%2Fkabel.entreri.de%2FYXbp1dNrJeOF8giAFFYWxvmf&ver=0.0.6
 tor://webtunnel@[2001:db8:945c:e0b9:7e4c:c974:ff00:d4c5]:443/91937F3EFB3BE5169788AC7C8BF07460B7E306DB?url=https%3A%2F%2Fkabel.entreri.de%2FYXbp1dNrJeOF8giAFFYWxvmf&ver=0.0.7
 tor://webtunnel@[2001:db8:aeb9:7a97:6e50:b4b3:d886:388b]:443/FCAD64CFACC6E45CF92087436D039BF9EC8B4C75?url=https%3A%2F%2Fbridge.baby%2FBxAgfOKz0jrrDCfHgLTyQ3d0&ver=0.0.7
+tor://webtunnel@[2001:db8:bb9d:97fd:ed39:10a0:2f60:73b3]:443/3068C8728C4FCBFD3AD9E0AE1CBBF69F7DEBE7E6?url=https%3A%2F%2Fdrive.gehenna.cz%2F9F2A77B13C&ver=0.0.6
 tor://webtunnel@[2001:db8:d6a2:b451:2d12:110f:9b9d:1c6f]:443/6A0ED48A07E9CAD0136BAC88F48FE021A806341A?url=https%3A%2F%2F2rg94buxxjsr3mps.myfritz.net%2Fwebtunnel-secret-c88aa1d074e37cadd3f6c7f1&ver=0.0.5
